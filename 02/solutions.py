@@ -83,11 +83,6 @@ def moveRight(posLetter):
 def main():
     os.chdir(os.path.dirname(os.path.abspath(__file__)))
 
-    # ring buffer
-    buffer = []
-    for i in "roygbv":
-        buffer.append(i)
-
     inputFile = "./input.txt"
     # inputFile = './input_test.txt'
 
